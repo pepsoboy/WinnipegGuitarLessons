@@ -1,0 +1,320 @@
+# 🎸 Full `index.html` for Artem Gaysul Guitar Lessons
+
+Save this file as `index.html` and upload it to Cloudflare Pages, Netlify, or GitHub Pages.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artem Gaysul | Guitar Lessons in Winnipeg</title>
+  <meta
+    name="description"
+    content="Acoustic and electric guitar lessons in Winnipeg and online. Learn your favorite songs with fun, practical lessons."
+  />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            auroraGreen: '#00ffaa',
+            auroraBlue: '#00aaff',
+            auroraPurple: '#aa00ff',
+            darkBg: '#0a0e1a',
+            darkCard: '#151b2d',
+            darkBorder: '#2a2f3e'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      background:
+        radial-gradient(circle at 20% 20%, rgba(0,255,170,0.08), transparent 35%),
+        radial-gradient(circle at 80% 10%, rgba(0,170,255,0.08), transparent 35%),
+        radial-gradient(circle at 50% 80%, rgba(170,0,255,0.08), transparent 40%),
+        #0a0e1a;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, #00ffaa, #00aaff, #aa00ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .glass {
+      background: rgba(21, 27, 45, 0.75);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 35px rgba(0, 255, 170, 0.12);
+      border-color: rgba(0, 255, 170, 0.35);
+    }
+  </style>
+</head>
+<body class="text-gray-200">
+
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 z-50 glass">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="text-2xl font-bold gradient-text">Artem</a>
+      <div class="hidden md:flex gap-6 text-sm">
+        <a href="#about" class="hover:text-auroraGreen">About</a>
+        <a href="#principles" class="hover:text-auroraGreen">How I Teach</a>
+        <a href="#pricing" class="hover:text-auroraGreen">Pricing</a>
+        <a href="#contact" class="hover:text-auroraGreen">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="min-h-screen flex items-center justify-center px-6 pt-24">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="uppercase tracking-[0.3em] text-sm text-gray-400 mb-4">
+        Guitar Lessons in Winnipeg & Online
+      </p>
+
+      <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+        Hey, I'm <span class="gradient-text">Artem</span>
+      </h1>
+
+      <p class="text-2xl md:text-3xl font-semibold text-gray-200 mb-6">
+        Acoustic & Electric Guitar Teacher
+      </p>
+
+      <p class="max-w-3xl mx-auto text-lg md:text-xl text-gray-400 leading-relaxed mb-10">
+        Want to learn guitar without boring lessons? Awesome.
+        We'll work on the songs you actually love, build solid right-hand and left-hand technique,
+        and make real progress from day one.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          href="#contact"
+          class="px-8 py-4 rounded-full font-semibold text-darkBg bg-gradient-to-r from-auroraGreen to-auroraBlue hover:scale-105 transition"
+        >
+          Book Your First Lesson
+        </a>
+
+        <a
+          href="#pricing"
+          class="px-8 py-4 rounded-full border border-auroraGreen hover:bg-auroraGreen hover:text-darkBg transition"
+        >
+          View Pricing
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-4xl font-bold mb-6 gradient-text">About Me</h2>
+        <p class="text-gray-400 leading-relaxed mb-4">
+          Hi! My name is <strong class="text-white">Artem</strong>.
+        </p>
+        <p class="text-gray-400 leading-relaxed mb-4">
+          I teach children and adults how to play both acoustic and electric guitar.
+        </p>
+        <p class="text-gray-400 leading-relaxed mb-4">
+          You'll learn proper right-hand and left-hand positioning, chords, rhythm,
+          strumming, exercises, and the practical skills needed to play confidently.
+        </p>
+        <p class="text-gray-400 leading-relaxed">
+          My goal is simple: help you play music you truly enjoy.
+        </p>
+      </div>
+
+      <div class="glass rounded-3xl p-10 text-center">
+        <div class="text-8xl mb-4">🎸</div>
+        <h3 class="text-2xl font-bold mb-2">Play the Songs You Love</h3>
+        <p class="text-gray-400">
+          Rock, acoustic, metal, pop, and singing with guitar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section id="principles" class="py-24 px-6 bg-white/5">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-14 gradient-text">How I Teach</h2>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="glass rounded-3xl p-8 card-hover">
+          <h3 class="text-2xl font-bold mb-3">1. Always Available</h3>
+          <p class="text-gray-400">
+            Got a question between lessons? Message me anytime.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <h3 class="text-2xl font-bold mb-3">2. No Boring Lessons</h3>
+          <p class="text-gray-400">
+            Only the theory you actually need, plus lots of hands-on practice.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <h3 class="text-2xl font-bold mb-3">3. Play What You Love</h3>
+          <p class="text-gray-400">
+            We learn your favorite songs and still keep up with important exercises.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 card-hover">
+          <h3 class="text-2xl font-bold mb-3">4. Personalized Schedule</h3>
+          <p class="text-gray-400">
+            Lesson frequency depends on your goals, age, and progress.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You'll Learn -->
+  <section class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-14 gradient-text">What You'll Learn</h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Proper right-hand technique</div>
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Proper left-hand technique</div>
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Chords & transitions</div>
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Rhythm & strumming</div>
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Finger exercises</div>
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Scales & improvisation</div>
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Acoustic & electric songs</div>
+        <div class="glass rounded-2xl p-6 card-hover">🎸 Confidence while playing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <!-- Pricing -->
+<section id="pricing" class="py-24 px-6 bg-white/5">
+  <div class="max-w-4xl mx-auto text-center">
+    <h2 class="text-4xl font-bold mb-12 gradient-text">Pricing</h2>
+
+    <!-- Free Trial Badge -->
+    <div class="inline-block mb-8 px-6 py-3 rounded-full bg-emerald-400/10 border border-emerald-400/30 text-emerald-300 font-semibold">
+      🎁 First Lesson is FREE
+    </div>
+
+    <div class="glass rounded-3xl p-10 border border-emerald-400/20">
+      <p class="text-gray-400 uppercase tracking-widest text-sm mb-3">
+        Private Guitar Lessons
+      </p>
+
+      <div class="text-6xl md:text-7xl font-extrabold gradient-text mb-3">
+        $40 CAD
+      </div>
+
+      <p class="text-gray-400 text-lg mb-2">per 60-minute lesson</p>
+      <p class="text-emerald-300 font-semibold mb-8">
+        🎁 Your first lesson is completely free!
+      </p>
+
+      <div class="max-w-xl mx-auto text-left space-y-3 text-gray-300 mb-8">
+        <p>✅ First lesson is FREE</p>
+        <p>✅ Acoustic and electric guitar</p>
+        <p>✅ Personalized lessons</p>
+        <p>✅ Technique, chords, rhythm, and songs</p>
+        <p>✅ Support between lessons</p>
+        <p>✅ Online or in-person</p>
+      </div>
+
+      <a
+        href="#contact"
+        class="inline-block px-8 py-4 rounded-full font-semibold text-darkBg bg-gradient-to-r from-auroraGreen to-auroraBlue hover:scale-105 transition"
+      >
+        Book Your Free First Lesson
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- Schedule -->
+  <section class="py-24 px-6">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-14 gradient-text">Recommended Lesson Frequency</h2>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="glass rounded-3xl p-8 text-center card-hover">
+          <div class="text-6xl mb-4">🧒</div>
+          <h3 class="text-2xl font-bold mb-3">Children</h3>
+          <p class="text-gray-400">
+            Up to <strong class="text-white">3 lessons per week</strong>
+            for faster progress and strong learning habits.
+          </p>
+        </div>
+
+        <div class="glass rounded-3xl p-8 text-center card-hover">
+          <div class="text-6xl mb-4">🧑</div>
+          <h3 class="text-2xl font-bold mb-3">Adults</h3>
+          <p class="text-gray-400">
+            Usually <strong class="text-white">1–2 lessons per week</strong>, depending on your goals.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 px-6 bg-white/5">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-5xl font-bold mb-6 gradient-text">
+        Ready to Start Playing Guitar?
+      </h2>
+
+      <p class="text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed mb-8">
+        Learn your favorite songs, build solid technique,
+        and actually enjoy every lesson.
+      </p>
+
+      <div class="glass rounded-3xl p-8 max-w-2xl mx-auto">
+        <p class="text-lg mb-3">📍 Winnipeg, Manitoba, Canada</p>
+        <p class="text-lg mb-3">💻 Online & In-Person Lessons</p>
+        <p class="text-lg mb-6">🎸 Acoustic & Electric Guitar</p>
+
+        <p class="text-gray-400 mb-6">
+  📞 Phone: <a href="tel:+2046196375" class="text-auroraGreen hover:underline">
+    +1 (204) 555-1234
+  </a>
+</p>
+
+        <a
+          href="mailto:artemgaysul@gmail.com"
+          class="inline-block px-8 py-4 rounded-full font-semibold text-darkBg bg-gradient-to-r from-auroraGreen to-auroraBlue hover:scale-105 transition"
+        >
+          Contact Me
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-8 px-6 border-t border-white/10 text-center text-gray-500">
+    © 2026 Artem Gaysul • Guitar Lessons in Winnipeg and Online
+  </footer>
+
+</body>
+</html>
+```
